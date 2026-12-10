@@ -7,5 +7,5 @@ web_scraper/books.json
 recommender/data/
 .pytest_cache/
 
-# Personal editor/agent config
-.claude/
+# Personal Claude Code settings (project instructions and skills are tracked)
+.claude/settings.local.json
